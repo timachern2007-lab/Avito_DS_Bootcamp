@@ -64,3 +64,23 @@ python train_qa_v2.py \
 # 4. Финальный ансамбль и сабмит
 python vote_3.py
 ```
+## Веса обученных моделей
+
+Чекпоинты всех трёх моделей (сжатые в `bf16` без потери качества) загружены в **[GitHub Releases (v1.0)]([https://github.com/timachern2007-lab/avito-price-extraction/releases/tag/v1.0](https://github.com/timachern2007-lab/Avito_DS_Bootcamp/releases/tag/v1.0))**.
+
+| Модель | Файл в релизе | Путь для инференса |
+| :--- | :--- | :--- |
+| `ai-forever/ruRoberta-large` | `ruroberta_qa_bf16.pt` | `models/ruroberta_qa/best_model.pt` |
+| `ai-forever/ruBert-large` | `rubert_large_bf16.pt` | `models/rubert_large/best_model.pt` |
+| `FacebookAI/xlm-roberta-base` | `xlm_roberta_bf16.pt` | `models/xlm_roberta/best_model.pt` |
+
+### Инференс без переобучения
+
+Скачайте файлы из релиза, разложите их по путям из таблицы выше и запустите генерацию предсказаний:
+
+```bash
+python train_qa.py --eval-only
+python train_qa_v2.py --model ai-forever/ruBert-large --run-name rubert_large --eval-only
+python train_qa_v2.py --model FacebookAI/xlm-roberta-base --run-name xlm_roberta --eval-only
+python vote_3.py
+```
