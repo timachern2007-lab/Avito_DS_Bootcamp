@@ -1,0 +1,17 @@
+# Python & IDE
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.DS_Store
+
+# Данные, веса и промежуточные артефакты
+data/
+models/
+outputs/
+*.pt
+*.bin
+*.safetensors
+*.csv
+
+!outputs/answer_vote_3.csv

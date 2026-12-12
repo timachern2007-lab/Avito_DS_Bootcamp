@@ -1,0 +1,7 @@
+torch>=2.4
+transformers>=4.45
+pandas>=2.2
+numpy>=1.26
+tqdm>=4.66
+sentencepiece>=0.2
+protobuf>=4.25
