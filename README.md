@@ -124,7 +124,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Инференс на готовых весах
-Обученные чекпоинты (сжатые в `bf16` без потери качества) опубликованы в **[GitHub Releases (v1.0)]((https://github.com/timachern2007-lab/Avito_DS_Bootcamp/releases/tag/v1.0))**.
+Обученные чекпоинты (сжатые в `bf16` без потери качества) опубликованы в **[GitHub Releases (v1.0)](https://github.com/timachern2007-lab/Avito_DS_Bootcamp/releases/tag/v1.0)**.
 
 | Модель | Файл в релизе | Локальный путь |
 | :--- | :--- | :--- |
